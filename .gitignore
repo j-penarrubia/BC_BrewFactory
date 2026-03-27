@@ -1,0 +1,9 @@
+.alpackages/
+*.app
+.rad/
+rad.json
+.vscode/rad.json
+.vscode/launch.json
+.DS_Store
+Thumbs.db
+app.json
