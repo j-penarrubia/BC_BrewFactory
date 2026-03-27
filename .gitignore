@@ -1,4 +1,5 @@
 .alpackages/
+.alcache/  
 *.app
 .rad/
 rad.json
@@ -6,4 +7,3 @@ rad.json
 .vscode/launch.json
 .DS_Store
 Thumbs.db
-app.json
